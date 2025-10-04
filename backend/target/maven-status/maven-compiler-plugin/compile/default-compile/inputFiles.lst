@@ -1,0 +1,14 @@
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/controller/FoodController.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/dto/UserDto.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/dto/DonationDto.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/controller/AuthController.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/repository/UserRepository.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/dto/RequestDto.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/controller/GlobalExceptionHandler.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/model/Donation.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/config/SecurityConfig.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/model/User.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/model/Request.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/repository/RequestRepository.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/repository/DonationRepository.java
+/Users/ahalyakc/Documents/real mini project/backend/src/main/java/com/foodshare/FoodSharingApplication.java

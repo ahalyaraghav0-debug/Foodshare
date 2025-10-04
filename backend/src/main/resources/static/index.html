@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Sharing App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <div class="container" id="indexPage">
+  <h1>Food Sharing Platform 🍲</h1>
+
+  <!-- Add Food Section -->
+  <div>
+    <h2>Donate Food</h2>
+    <form id="foodForm">
+      <input type="text" id="foodName" placeholder="Food name" required>
+      <input type="number" id="foodQty" placeholder="Quantity" required>
+      <input type="text" id="foodContact" placeholder="Contact" required>
+      <input type="date" id="foodExpiry" required>
+      <input type="text" id="foodLocation" placeholder="Location" required>
+      <button type="submit">Add Food</button>
+    </form>
+    <div id="foodErrors" class="errors" aria-live="polite"></div>
+  </div>
+
+  <!-- Food List Section -->
+  <div>
+    <h2>Available Food</h2>
+    <table id="foodListTable">
+      <thead>
+        <tr><th>Name</th><th>Qty</th><th>Expiry</th><th>Location</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button onclick="loadFoodList()">Refresh List</button>
+  </div>
+
+  <!-- Request Section -->
+  <div>
+    <h2>Request Food</h2>
+    <form id="requestForm">
+      <input type="text" id="requestName" placeholder="Food name" required>
+      <input type="number" id="requestQty" placeholder="Quantity" required>
+      <input type="text" id="requestContact" placeholder="Contact" required>
+      <input type="date" id="requestExpiry">
+      <input type="text" id="requestLocation" placeholder="Location">
+      <button type="submit">Add Request</button>
+    </form>
+    <div id="requestErrors" class="errors" aria-live="polite"></div>
+
+    <h3>Requests</h3>
+    <table id="requestListTable">
+      <thead>
+        <tr><th>Name</th><th>Qty</th><th>Expiry</th><th>Location</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button onclick="loadRequests()">Refresh Requests</button>
+  </div>
+
+  <!-- Matches Section -->
+  <div>
+    <h2>Find Matches</h2>
+    <button onclick="loadMatches()">Find Matches</button>
+    <table id="matchesTable">
+      <thead>
+        <tr><th>Name</th><th>Qty</th><th>Expiry</th><th>Location</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <!-- Protected actions -->
+  <div style="margin-top:18px;">
+    <button id="manageDonationsBtn" style="display:none;">Manage my donations</button>
+    <button id="adminPanelBtn" style="display:none;">Admin Panel</button>
+  </div>
+
+  <script src="nav.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

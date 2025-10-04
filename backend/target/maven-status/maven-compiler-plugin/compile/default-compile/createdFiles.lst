@@ -1,0 +1,14 @@
+com/foodshare/model/Donation.class
+com/foodshare/model/Request.class
+com/foodshare/repository/UserRepository.class
+com/foodshare/dto/UserDto.class
+com/foodshare/config/SecurityConfig.class
+com/foodshare/FoodSharingApplication.class
+com/foodshare/controller/GlobalExceptionHandler.class
+com/foodshare/dto/DonationDto.class
+com/foodshare/dto/RequestDto.class
+com/foodshare/repository/RequestRepository.class
+com/foodshare/controller/AuthController.class
+com/foodshare/repository/DonationRepository.class
+com/foodshare/model/User.class
+com/foodshare/controller/FoodController.class
